@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-191330-9292-InfinitelyManyStartsReachSamePrimeByTotientPlusOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "3b0bab67e2910b0ad09539ed816334faeef6f673eaa2a95ce0c29ce9382daaa7",
+      "source": {
+        "revision": "530ece73a28a625a0521344aa80bf32751a6a2e6",
+        "path": "README.md",
+        "sha256": "3d7bc7dd0eeb344a426ed6dabe7872cfe2ffae72063725f06eb0cdfc0f0ebc69",
+        "authors": [
+          "Daniel M. Finucane"
+        ],
+        "locator": "Section 9, printed page 81 (PDF page 77), second question in the paragraph beginning “A curious problem of Finucane asks”.",
+        "prior_credit": "Paul Erdős and Ronald L. Graham credit Finucane in their 1980 book. Richard K. Guy's General Index gives Daniel M. Finucane for problem B41."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a prime $p$ for which the set\n\n$$\\bigl\\{n\\in\\mathbb{Z}_{>0}:\\exists k\\in\\mathbb{Z}_{\\ge 0},\\ T^k(n)=p\\bigr\\}$$\n\nis infinite?",
+          "title": "Can infinitely many starts reach the same prime under totient plus one?",
+          "value": "The Lean target asks whether one fixed prime is reached by infinitely many positive starting integers."
+        },
+        "zh": {
+          "statement": "是否存在一个素数 $p$，使得集合\n\n$$\\bigl\\{n\\in\\mathbb{Z}_{>0}:\\exists k\\in\\mathbb{Z}_{\\ge 0},\\ T^k(n)=p\\bigr\\}$$\n\n是无限集？",
+          "title": "欧拉函数加一的迭代能否让无穷多个起点到达同一素数",
+          "value": "Lean 命题明确询问是否存在一个固定素数，能由无穷多个不同的正整数起点迭代到达。"
+        }
+      }
+    }
+  }
 }
